@@ -1,5 +1,4 @@
 Validation report for ogc.profiles.cc.taslar - TASLAR profile of DCAT/TASL
-Generated 2026-12-01T03:43:28.784196+00:00
 === Files ===
 Using examples/taslar.ttl from examples
 === End Files ===
