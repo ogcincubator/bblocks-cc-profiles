@@ -167,18 +167,18 @@
 
 <https://ogcincubator.github.io/bblocks-cc-profiles/build/bblocks.ttl> a prov:Entity ;
     dct:format "text/turtle" ;
-    prov:wasAttributedTo _:cb17caf309480aef05445dd7a46743acf217e15b3127bcd675b9d6d47f4e1a1c58c ;
+    prov:wasAttributedTo _:cb115e36eca8706f0f921250bc7ebfc5ebafdccfcb35f5dee03792b4cc957b6f3e4 ;
     prov:wasGeneratedBy [ a prov:Activity ;
-            prov:endedAtTime "2026-12-07T03:36:07.885187"^^xsd:dateTime ;
-            prov:startedAtTime "2026-12-07T03:36:07.703738"^^xsd:dateTime ;
+            prov:endedAtTime "2026-12-10T03:39:30.397118"^^xsd:dateTime ;
+            prov:startedAtTime "2026-12-10T03:39:30.208682"^^xsd:dateTime ;
             prov:used [ a prov:Entity ;
                     dct:format "application/yaml" ;
                     rdfs:seeAlso <file:///src/ogc/bblocks/register-context.yaml> ],
                 [ a prov:Entity ;
                     dct:format "application/json" ;
-                    dct:hasVersion "git:8e4d2ac01f14593c9ebb15e56f3a354bbb4efa67" ;
+                    dct:hasVersion "git:8440b53dd99b6b5a0f526650e49399687613feea" ;
                     rdfs:seeAlso <https://ogcincubator.github.io/bblocks-cc-profiles/build/register.json> ] ;
-            prov:wasAssociatedWith _:cb17caf309480aef05445dd7a46743acf217e15b3127bcd675b9d6d47f4e1a1c58c ] .
+            prov:wasAssociatedWith _:cb115e36eca8706f0f921250bc7ebfc5ebafdccfcb35f5dee03792b4cc957b6f3e4 ] .
 
 <bblocks://ogc.profiles.cc.tasl> a skos:Concept,
         dcat:Dataset,
@@ -292,7 +292,7 @@
 """^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:description """TASL is described [here](https://wiki.creativecommons.org/wiki/Recommended_practices_for_attribution)
 """^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
-    dct:modified "2026-12-07T03:35:54.668727"^^xsd:dateTime ;
+    dct:modified "2026-12-10T03:39:15.564945"^^xsd:dateTime ;
     owl:imports <https://ogcincubator.github.io/geodcat-ogcapi-records/build/register.json>,
         <https://opengeospatial.github.io/bblocks/register.json> ;
     skos:hasTopConcept <bblocks://ogc.profiles.cc.stac.extensions.geodcat-stac-tasl>,
@@ -316,9 +316,9 @@
     foaf:homepage <https://ogcincubator.github.io/bblocks-cc-profiles/> ;
     bblocks:hasValidationReport <https://ogcincubator.github.io/bblocks-cc-profiles/build/tests/report.html> .
 
-_:cb17caf309480aef05445dd7a46743acf217e15b3127bcd675b9d6d47f4e1a1c58c a prov:Agent,
+_:cb115e36eca8706f0f921250bc7ebfc5ebafdccfcb35f5dee03792b4cc957b6f3e4 a prov:Agent,
         schema:SoftwareApplication ;
     rdfs:label "OGC-NA tools" ;
-    dct:hasVersion "0.6.2" ;
+    dct:hasVersion "0.6.3" ;
     rdfs:seeAlso <https://github.com/opengeospatial/ogc-na-tools> .
 
