@@ -169,15 +169,15 @@
     dct:format "text/turtle" ;
     prov:wasAttributedTo _:cb115e36eca8706f0f921250bc7ebfc5ebafdccfcb35f5dee03792b4cc957b6f3e4 ;
     prov:wasGeneratedBy [ a prov:Activity ;
-            prov:endedAtTime "2026-12-10T03:39:30.397118"^^xsd:dateTime ;
-            prov:startedAtTime "2026-12-10T03:39:30.208682"^^xsd:dateTime ;
+            prov:endedAtTime "2026-12-13T03:39:51.087834"^^xsd:dateTime ;
+            prov:startedAtTime "2026-12-13T03:39:50.991604"^^xsd:dateTime ;
             prov:used [ a prov:Entity ;
-                    dct:format "application/yaml" ;
-                    rdfs:seeAlso <file:///src/ogc/bblocks/register-context.yaml> ],
-                [ a prov:Entity ;
                     dct:format "application/json" ;
-                    dct:hasVersion "git:8440b53dd99b6b5a0f526650e49399687613feea" ;
-                    rdfs:seeAlso <https://ogcincubator.github.io/bblocks-cc-profiles/build/register.json> ] ;
+                    dct:hasVersion "git:92f85f5459cc0f3da50509746ae80f8ea3a6472a" ;
+                    rdfs:seeAlso <https://ogcincubator.github.io/bblocks-cc-profiles/build/register.json> ],
+                [ a prov:Entity ;
+                    dct:format "application/yaml" ;
+                    rdfs:seeAlso <file:///src/ogc/bblocks/register-context.yaml> ] ;
             prov:wasAssociatedWith _:cb115e36eca8706f0f921250bc7ebfc5ebafdccfcb35f5dee03792b4cc957b6f3e4 ] .
 
 <bblocks://ogc.profiles.cc.tasl> a skos:Concept,
@@ -292,7 +292,7 @@
 """^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:description """TASL is described [here](https://wiki.creativecommons.org/wiki/Recommended_practices_for_attribution)
 """^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
-    dct:modified "2026-12-10T03:39:15.564945"^^xsd:dateTime ;
+    dct:modified "2026-12-13T03:39:42.581586"^^xsd:dateTime ;
     owl:imports <https://ogcincubator.github.io/geodcat-ogcapi-records/build/register.json>,
         <https://opengeospatial.github.io/bblocks/register.json> ;
     skos:hasTopConcept <bblocks://ogc.profiles.cc.stac.extensions.geodcat-stac-tasl>,

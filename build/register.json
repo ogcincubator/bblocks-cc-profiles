@@ -3,7 +3,7 @@
   "name": "Profiles of OGC standards using CC profiles",
   "abstract": "Working space for exploring Creative Commons \n",
   "description": "TASL is described [here](https://wiki.creativecommons.org/wiki/Recommended_practices_for_attribution)\n",
-  "modified": "2026-12-10T03:39:15.564945",
+  "modified": "2026-12-13T03:39:42.581586",
   "tooling": {
     "bblocks-postprocess": {
       "commitId": "4065de2c4e01c848710649f7c39631b6684feb91",
